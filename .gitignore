@@ -1,0 +1,11 @@
+data_jobs.csv
+*.csv
+*.zip
+*.tar
+*.tar.gz
+
+airflow/logs/
+**/__pycache__/
+*.pyc
+
+.env
